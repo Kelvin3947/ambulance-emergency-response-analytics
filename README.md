@@ -122,3 +122,31 @@ The report enables filtering by station, region, incident priority and month.
 ## Data Disclaimer
 
 This project uses entirely simulated ambulance operational data for educational and portfolio purposes. It does not represent actual ambulance service performance, patient records or official St John WA operational data.
+
+## Dashboard Preview
+
+### Executive Overview
+
+![Executive Overview](screenshots/Executive_Overview.png)
+
+### Operational Performance
+
+![Operational Performance](screenshots/Operational_Performance.png)
+
+## Microsoft Fabric Pipeline
+
+The pipeline orchestrates Bronze ingestion, Silver transformation and Gold analytics using sequential notebook activities.
+
+![Pipeline Orchestration](screenshots/Fabric_Pipeline_Orchestration.png)
+
+### Successful Pipeline Execution
+
+The complete pipeline executed successfully in 2 minutes and 32 seconds.
+
+| Activity | Duration | Status |
+|---|---|---|
+| Bronze Ingestion | 55 seconds | Succeeded |
+| Silver Transformation | 50 seconds | Succeeded |
+| Gold Analytics | 35 seconds | Succeeded |
+
+![Pipeline Execution](screenshots/Fabric_Pipeline_Execution.png)
