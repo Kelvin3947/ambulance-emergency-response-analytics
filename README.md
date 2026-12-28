@@ -127,17 +127,17 @@ This project uses entirely simulated ambulance operational data for educational 
 
 ### Executive Overview
 
-![Executive Overview](screenshots/Executive_Overview.png)
+![Executive Overview](Screenshots/Executive_Overview.png)
 
 ### Operational Performance
 
-![Operational Performance](screenshots/Operational_Performance.png)
+![Operational Performance](Screenshots/Operational_Performance.png)
 
 ## Microsoft Fabric Pipeline
 
 The pipeline orchestrates Bronze ingestion, Silver transformation and Gold analytics using sequential notebook activities.
 
-![Pipeline Orchestration](screenshots/Fabric_Pipeline_Orchestration.png)
+![Pipeline Orchestration](Screenshots/Fabric_Pipeline_Orchestration.png)
 
 ### Successful Pipeline Execution
 
@@ -149,4 +149,4 @@ The complete pipeline executed successfully in 2 minutes and 32 seconds.
 | Silver Transformation | 50 seconds | Succeeded |
 | Gold Analytics | 35 seconds | Succeeded |
 
-![Pipeline Execution](screenshots/Fabric_Pipeline_Execution.png)
+![Pipeline Execution](Screenshots/Fabric_Pipeline_Execution.png)
